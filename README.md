@@ -31,18 +31,43 @@ J'apprends surtout en construisant. Mes projets personnels sont mon terrain d'ex
   <img src="assets/title-stack.png" width="100%" alt="Ma stack" />
 </p>
 
-<table align="center">
-<tr><td align="right"><code>langages</code></td><td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python" />&nbsp;&nbsp;<img src="assets/icons/c.svg" height="40" alt="C" title="C" />&nbsp;&nbsp;<img src="assets/icons/prolog.svg" height="40" alt="Prolog" title="Prolog" />&nbsp;&nbsp;<img src="assets/icons/bash.svg" height="40" alt="Bash" title="Bash" />&nbsp;&nbsp;<img src="assets/icons/sql.svg" height="40" alt="SQL" title="SQL" />&nbsp;&nbsp;<img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;<img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP" />&nbsp;&nbsp;<img src="assets/icons/html5.svg" height="40" alt="HTML" title="HTML" /></td></tr>
-<tr><td align="right"><code>data & ml</code></td><td><img src="assets/icons/pandas.svg" height="40" alt="pandas" title="pandas" />&nbsp;&nbsp;<img src="assets/icons/numpy.svg" height="40" alt="NumPy" title="NumPy" />&nbsp;&nbsp;<img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn" />&nbsp;&nbsp;<img src="assets/icons/jupyter.svg" height="40" alt="Jupyter Notebook" title="Jupyter Notebook" /></td></tr>
-<tr><td align="right"><code>web</code></td><td><img src="assets/icons/react.svg" height="40" alt="React" title="React" /></td></tr>
-<tr><td align="right"><code>outils</code></td><td><img src="assets/icons/git.svg" height="40" alt="Git" title="Git" />&nbsp;&nbsp;<img src="assets/icons/github.svg" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;<img src="assets/icons/linux.svg" height="40" alt="Linux" title="Linux" />&nbsp;&nbsp;<img src="assets/icons/vscode.svg" height="40" alt="VS Code" title="VS Code" /></td></tr>
-<tr><td align="right"><code>création</code></td><td><img src="assets/icons/figma.svg" height="40" alt="Figma" title="Figma" />&nbsp;&nbsp;<img src="assets/icons/blender.svg" height="40" alt="Blender" title="Blender" />&nbsp;&nbsp;<img src="assets/icons/unity.svg" height="40" alt="Unity" title="Unity" /></td></tr>
-</table>
+<p align="center">
+  <img src="assets/stack.png" width="100%" alt="Langages : Python, C, Prolog, Bash, SQL, JavaScript, PHP, HTML · Data & ML : pandas, NumPy, scikit-learn, Jupyter · Web : React · Outils : Git, GitHub, Linux, VS Code · Création : Figma, Blender, Unity" />
+</p>
 
 <p align="center">
   <img src="assets/separator.gif" width="100%" alt="" />
 </p>
 
-<!-- À venir : domaines d'intérêt · compétences · projets · expérimentations · passions · objectifs · contact -->
+<p align="center">
+  <img src="assets/title-projects.png" width="100%" alt="Mes projets" />
+</p>
 
-<sub>Visuels animés : circuit néon par Randomberger (randomberger.com) · autres GIF : crédits à compléter · Icônes : Devicon (MIT) · Police des titres : « Wrong time, right place » par Junkohanhero.</sub>
+<p align="center">
+  <a href="https://github.com/NEXXIE123/Scan-classificator"><img src="assets/card-scan.png" width="32%" alt="Scan-classificator : classification de documents scannés, en cours" /></a>
+  <a href="https://github.com/NEXXIE123/Furfur_ia"><img src="assets/card-furfur.png" width="32%" alt="Furfur IA : OCR de livres et base de données, en cours" /></a>
+  <img src="assets/card-saga.png" width="32%" alt="SAGA : app d'apprentissage des langues avec IA, en cours" />
+</p>
+<p align="center">
+  <a href="https://nexxie123.github.io/portfolio_alix_ducci/html/projects.html"><img src="assets/card-nextbuy.png" width="32%" alt="NextBuy : analyse e-commerce Instacart, terminé" /></a>
+  <a href="https://nexxie123.github.io/portfolio_alix_ducci/html/projects.html"><img src="assets/card-tardis.png" width="32%" alt="TARDIS : prédiction des retards SNCF, terminé" /></a>
+  <a href="https://nexxie123.github.io/portfolio_alix_ducci/html/projects.html"><img src="assets/card-alice.png" width="32%" alt="Alice in Wonderland : moteur NLP, terminé" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/separator.gif" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="assets/title-mood.png" width="100%" alt="Moodboard" />
+  <img src="assets/moodboard.png" width="100%" alt="" />
+  <img src="assets/quote.png" width="100%" alt="why is the unknown so familiar?" />
+</p>
+
+<p align="center">
+  <img src="assets/separator.gif" width="100%" alt="" />
+</p>
+
+<!-- À venir : domaines d'intérêt · passions · objectifs · contact -->
+
+<sub>Visuels animés : circuit néon par Randomberger (randomberger.com) · images du moodboard et autres GIF : crédits à compléter · Icônes : Devicon (MIT) · Police des titres : « Wrong time, right place » par Junkohanhero.</sub>
