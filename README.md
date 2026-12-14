@@ -53,6 +53,9 @@ J'apprends surtout en construisant. Mes projets personnels sont mon terrain d'ex
   <a href="https://nexxie123.github.io/portfolio_alix_ducci/html/projects.html"><img src="assets/card-tardis.png" width="32%" alt="TARDIS : prédiction des retards SNCF, terminé" /></a>
   <a href="https://nexxie123.github.io/portfolio_alix_ducci/html/projects.html"><img src="assets/card-alice.png" width="32%" alt="Alice in Wonderland : moteur NLP, terminé" /></a>
 </p>
+<p align="center">
+  <a href="https://github.com/NEXXIE123/purple-cybercore-firefox"><img src="assets/card-purple-cybercore.png" width="32%" alt="Purple Cybercore : dashboard nouvel onglet et thème violet pour Firefox, en cours" /></a>
+</p>
 
 <p align="center">
   <img src="assets/separator.gif" width="100%" alt="" />
